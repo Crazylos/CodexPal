@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Presentation Coach</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>AI Presentation Coach</h1>
+        <p class="subtitle">
+          Record your presentation, get instant analysis, and improve with actionable feedback.
+        </p>
+      </header>
+
+      <section class="card" id="record-screen">
+        <button id="record-btn" class="record-btn" aria-live="polite">Start Recording</button>
+        <p id="status" class="status">Press record and start speaking.</p>
+      </section>
+
+      <section class="card hidden" id="results-screen">
+        <div class="score-grid" id="score-grid"></div>
+
+        <h2>Transcript</h2>
+        <p id="transcript" class="transcript"></p>
+
+        <h2>Feedback</h2>
+        <ul id="suggestions" class="suggestions"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
