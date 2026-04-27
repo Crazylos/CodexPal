@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | PresentPal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="top-nav">
+        <a class="brand" href="index.html">PresentPal</a>
+        <nav>
+          <a href="coach.html">Coach</a>
+          <a class="active" href="dashboard.html">Dashboard</a>
+        </nav>
+      </header>
+
+      <main class="dashboard-layout">
+        <section class="panel">
+          <div class="panel-head">
+            <h1>Recordings Dashboard</h1>
+            <button id="clear-btn" class="btn ghost danger">Clear All</button>
+          </div>
+          <p class="subtle">Your latest presentation analyses are stored locally in this browser.</p>
+        </section>
+
+        <section class="panel">
+          <div id="session-list" class="session-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

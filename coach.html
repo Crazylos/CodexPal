@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coach Session | PresentPal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="top-nav">
+        <a class="brand" href="index.html">PresentPal</a>
+        <nav>
+          <a class="active" href="coach.html">Coach</a>
+          <a href="dashboard.html">Dashboard</a>
+        </nav>
+      </header>
+
+      <main class="content-grid">
+        <section class="panel">
+          <h1>Record a Practice Session</h1>
+          <p class="subtle">Tap the button, speak naturally, and stop when done.</p>
+          <button id="record-btn" class="record-btn" aria-live="polite">Start Recording</button>
+          <p id="status" class="status">Press record and start speaking.</p>
+        </section>
+
+        <section class="panel hidden" id="results-screen">
+          <div class="panel-head">
+            <h2>Session Results</h2>
+            <a class="mini-link" href="dashboard.html">View all sessions →</a>
+          </div>
+
+          <div class="score-grid" id="score-grid"></div>
+
+          <h3>Transcript</h3>
+          <p id="transcript" class="transcript"></p>
+
+          <h3>Actionable Suggestions</h3>
+          <ul id="suggestions" class="suggestions"></ul>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
